@@ -52,13 +52,13 @@ customer_data = [
 ]
 
 product_data = [
-    ("Monitor", 256),
-    ("Keyboard", 128)
+    ("Monitor", 25600),
+    ("Keyboard", 12800)
 ]
 
 order_data = [
-    (1, 256),
-    (2, 512)
+    (1, 25600),
+    (2, 51200)
 ]
 
 order_item_data = [
