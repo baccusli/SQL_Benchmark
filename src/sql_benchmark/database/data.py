@@ -97,7 +97,7 @@ PRODUCT_ADJECTIVES = [
     # Connectivity & Power
     "Wireless", "Bluetooth", "Wi-Fi 7", "5G", "USB-C", "Thunderbolt", "Solar", 
     "Rechargeable", "Fast-Charging", "Magnetic", "MagSafe", "Cordless", "Dual-Band", 
-    "Tri-Band", "Mesh", "Cloud-Connected", "IoT", "Smart", "Autonomous",
+    "Tri-Band", "Mesh", "Cloud-Connected", "IoT", "Smart", "Autonomous", "Drag Click",
 
     # Performance & Tier
     "Pro", "Ultra", "Max", "Plus", "Elite", "Prime", "Enterprise", "Studio", 
