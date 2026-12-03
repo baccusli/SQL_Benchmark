@@ -6,7 +6,7 @@ def generate_data(
         num_orders,
         seed
 ):
-    first_names = [
+    FIRST_NAMES = [
         "Ada", "Adele", "Alan", "Alonzo", "Andrej", "Andrew", "Anita", "Bjarne", 
         "Bill", "Baccus", "Brendan", "Brian", "Butler", "Carl", "Charles", "Claude", 
         "Cliff", "Daphne", "David", "Dennis", "Donald", "Dorothy", "Douglas", "Edgar", 
@@ -22,7 +22,7 @@ def generate_data(
         "Whitfield", "William", "Woz", "Yann", "Yukihiro"
     ]
 
-    last_names = [
+    LAST_NAMES = [
         "Abelson", "Adleman", "Aho", "Allen", "Amdahl", "Atanasoff", "Babbage", 
         "Backus", "Bartik", "Berners-Lee", "Boole", "Borg", "Brooks", "Buolamwini", 
         "Cerf", "Chomsky", "Church", "Clarke", "Codd", "Conway", "Cook", "Conway", 
@@ -40,7 +40,7 @@ def generate_data(
         "Wirth", "Wozniak", "Zuse"
     ]
 
-    cities = [
+    CITIES = [
         "San Francisco", "San Jose", "Palo Alto", "Mountain View", "Cupertino", 
         "Menlo Park", "Sunnyvale", "Santa Clara", "Redwood City", "Berkeley", 
         "Oakland", "Seattle", "Redmond", "Bellevue", "Austin", "Boston", 
