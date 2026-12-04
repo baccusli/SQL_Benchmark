@@ -12,6 +12,14 @@ This experiment uses Python and SQLite to generate synthetic databases of differ
 
 How does the size of a relational database affect the execution time of different SQL queries?
 
+## Goals
+
+* Generate relational databases of different sizes
+* Use different SQL queries
+* Measure execution times of different queries
+* Analyze the relationship between database size and query execution time
+* Visualize relationship using matplotlib
+
 ## Prerequisites
 
 * Python 3.12+
