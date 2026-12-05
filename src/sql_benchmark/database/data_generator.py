@@ -41,4 +41,18 @@ def generate_data(
 
         if product not in unique_products:
             unique_products.add(product)
-            products.append(product, rng.randint(1000, 3276800))
+            products.append((product, rng.randint(1000, 3276800)))
+
+    orders = []
+    order_items = []
+
+    for _ in range(num_orders):
+        customer_id = rng.randint(1, num_customers)
+        num_items = rng.randint(1, 16)
+
+        for _ in range(num_items):
+            product_id = rng.randint(1, num_products)
+            quantity = rng.randint(1, 16)
+            order_items.append((customer_id, product_id, quantity))
+
+    return customers, products, orders, order_items
