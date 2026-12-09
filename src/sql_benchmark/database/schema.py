@@ -6,9 +6,10 @@ def create_table(connection):
     cursor.execute("""
     CREATE TABLE IF NOT EXISTS customers (
         customer_id INTEGER PRIMARY KEY AUTOINCREMENT,
-        name TEXT NOT NULL,
+        first_name TEXT NOT NULL,
+        last_name TEXT NOT NULL,
         city TEXT NOT NULL,
-        UNIQUE(name, city)
+        UNIQUE(first_name, last_name, city)
     );
     """)
 
