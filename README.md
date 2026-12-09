@@ -27,3 +27,10 @@ How does the size of a relational database affect the execution time of differen
 * Matplotlib (for data visualization)
 * pip (Python Package manager)
 
+## Methodology
+
+Datasets of different sizes will be generated.
+
+Each query will execute multiple times on each dataset. Execution time will be timed and analyzed.
+
+Using a fixed random seed will make the execution reproducible.
