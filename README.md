@@ -42,3 +42,18 @@ Datasets of different sizes will be generated.
 Each query will execute multiple times on each dataset. Execution time will be timed and analyzed.
 
 Using a fixed random seed will make the execution reproducible.
+
+## Experiment setup
+
+This experiment uses generated databases stored in SQLite database.
+
+Different sizes of datasets were tested, to investigate the relationship between database size and execution time of SQL queries.
+
+| Dataset | Customers | Products | Orders |
+|---------|-----------|----------|--------|
+| Small   | 100       | 50       | 500    |
+| Medium  | 1,000     | 200      | 5,000  |
+| Large   | 10,000    | 500      | 50,000 |
+| Very Large | 50,000 | 1,000    | 250,000 |
+
+All datasets are generated using a fixed random seed to make it reproducible.
