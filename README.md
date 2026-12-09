@@ -27,6 +27,14 @@ How does the size of a relational database affect the execution time of differen
 * Matplotlib (for data visualization)
 * pip (Python Package manager)
 
+### Python Dependencies
+
+Install the required packages using:
+
+```
+pip install -r requirements.txt
+```
+
 ## Methodology
 
 Datasets of different sizes will be generated.
