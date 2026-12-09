@@ -32,6 +32,7 @@ def generate_data(
             customers.append(customer)
 
     products = []
+    product_prices = {}
     unique_products = set()
 
     while len(products) < num_products:
@@ -41,18 +42,27 @@ def generate_data(
 
         if product not in unique_products:
             unique_products.add(product)
-            products.append((product, rng.randint(1000, 3276800)))
+            product_id = len(products) + 1
+            price = rng.randint(1000, 3276800)
+            products.append((product, price))
+            product_prices[product_id] = price
 
     orders = []
     order_items = []
 
     for _ in range(num_orders):
+        order_id = len(orders) + 1
         customer_id = rng.randint(1, num_customers)
         num_items = rng.randint(1, 16)
+        total = 0
 
         for _ in range(num_items):
             product_id = rng.randint(1, num_products)
             quantity = rng.randint(1, 16)
-            order_items.append((customer_id, product_id, quantity))
+            order_items.append((order_id, product_id, quantity))
+            price = product_prices[product_id] * quantity
+            total += price
+
+        orders.append((customer_id, total))
 
     return customers, products, orders, order_items
