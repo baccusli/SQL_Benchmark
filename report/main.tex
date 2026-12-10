@@ -1,8 +1,27 @@
 \documentclass[11pt, a4paper]{article}
 
+% Umlaute
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+
+\usepackage[english]{babel}
+\usepackage{csquotes}
+
+% Rand
+\usepackage{geometry}
+\geometry{a4paper, margin=2.5cm}
+
+% Zeilenabstand
+\usepackage{setspace}
+\onehalfspacing
+
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{marginnote}
+\usepackage{xcolor}
+
 \title{Wie beeinflusst die Größe der Datenbank die Ausführungszeit verschiedener SQL Abfragen}
 
-\maketitle
 \author{Yilin Baccus Li}
 \date{\today}
 
@@ -15,6 +34,8 @@
 
 % 2. Fachlicher Kontext
 \section{Darstellung des fachlichen Kontextes}
+
+
 
 % 3. Ergebnisse
 \section{Zusammenfassung meiner Ergebnisse als Beantwortung der Leitfrage}
