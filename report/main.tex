@@ -69,6 +69,28 @@
 % 3. Ergebnisse
 \section{Zusammenfassung meiner Ergebnisse als Beantwortung der Leitfrage}
 
+\subsection{Ergebnisse}
+
+\begin{center}
+\begin{tabular}{||c c c c||} 
+ \hline
+ Database size & WHERE (ms) & GROUP BY (ms) & JOIN (ms) \\ [0.5ex] 
+ \hline\hline
+ Small & 0.025 & 0.178 & 2.685 \\ 
+ \hline
+ Medium & 0.122 & 1.784 & 27.195 \\
+ \hline
+ Large & 1.545 & 16.738 & 301.294 \\
+ \hline
+ Very Large & 3.026 & 119.204 & 1684.111 \\[1ex] 
+ \hline
+\end{tabular}
+\end{center}
+
+\subsection{Zu welchem zentralem Ergebniss bin ich gekommen}
+
+\noindent Die Ergebnisse zeigen, dass zunehmende Datenbankgröße die Ausführungszeitein aller 3 SQL Abfragen verlängert. Die Stärke des Anstiegs ist deutlich anders. WHERE Abfragen sind auch bei großen Datenbanken sehr schnell (3.026ms, 100x länger als small). Komplexe Abfragen wie GROUP BY (119.204ms) und JOIN (1684.111ms) sind 600x länger als small. Dadurch wurde die Leitfrage beantwortet. Die Größe einer Datenbank beeinflusst die Ausführungszeit von SQL Abfragen.
+
 % 4. Praesentation
 \section{Struktur und Form meiner Präsentation}
 
