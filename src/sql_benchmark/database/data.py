@@ -38,7 +38,7 @@ CITIES = [
     "San Francisco", "San Jose", "Palo Alto", "Mountain View", "Cupertino", 
     "Menlo Park", "Sunnyvale", "Santa Clara", "Redwood City", "Berkeley", 
     "Oakland", "Seattle", "Redmond", "Bellevue", "Austin", "Boston", 
-    "Cambridge", "New York", "Pittsburgh", "Raleigh", "Durham", "Boulder", 
+    "California", "New York", "Pittsburgh", "Raleigh", "Durham", "Boulder", 
     "Denver", "Portland", "San Diego", "Los Angeles", "Irvine", "Salt Lake City",
 
     "Princeton", "Murray Hill", "Holmdel", "Armonk", "Yorktown Heights", 
