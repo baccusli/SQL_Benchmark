@@ -60,9 +60,10 @@ def main():
         (50000, 1000, 250000) # Very Large
     ]
 
-    all_results = {}
+    all_results = []
 
     for size in database_sizes:
+        print(f"Benchmarking database size: Customers = {size[0]}, Products = {size[1]}, Orders = {size[2]}")
         Path("shop.db").unlink(missing_ok=True)
         connection = sqlite3.connect("shop.db")
 
@@ -105,8 +106,11 @@ def main():
         results = {}
 
         results["WHERE"] = benchmark_query(connection, WHERE_QUERY)
+        print("Finished WHERE query benchmark.")
         results["GROUP BY"] = benchmark_query(connection, GROUP_BY_QUERY)
+        print("Finished GROUP BY query benchmark.")
         results["JOIN"] = benchmark_query(connection, JOIN_QUERY)
+        print("Finished JOIN query benchmark.")
 
         connection.close()
 
