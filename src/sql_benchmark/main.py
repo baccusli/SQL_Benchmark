@@ -1,6 +1,7 @@
 from pathlib import Path
 import sqlite3
 
+from reslults import save_results
 from sql_benchmark.benchmark.queries import GROUP_BY_QUERY, JOIN_QUERY, WHERE_QUERY
 from sql_benchmark.database.schema import create_table
 from sql_benchmark.database.data_generator import generate_data
@@ -115,3 +116,8 @@ def main():
             "orders": num_orders,
             "results": results
         })
+
+    save_results(all_results, "results.csv")
+
+if __name__ == "__main__":
+    main()
