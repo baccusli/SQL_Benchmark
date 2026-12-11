@@ -4,8 +4,6 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 
-\usepackage[english]{babel}
-\usepackage{csquotes}
 
 % Rand
 \usepackage{geometry}
@@ -19,6 +17,10 @@
 \usepackage{microtype}
 \usepackage{marginnote}
 \usepackage{xcolor}
+\usepackage{enumitem}
+\setlist{nosep}
+
+\setlength{\parindent}{0pt}
 
 \title{Wie beeinflusst die Größe der Datenbank die Ausführungszeit verschiedener SQL Abfragen}
 
@@ -140,16 +142,12 @@
 \noindent\textbf{Relationale Datenbank erstellt}\par
 \medskip
 
-\noindent Für das Experiment habe ich eine relationale Datenbank shop.db mit SQLite erstellt. Sie besteht aus 4 Tabellen: \texttt{customers}, \texttt{products}, \texttt{orders} und \texttt{order\_items}. Ich habe sie mit SQL-Befehlen wie \texttt{CREATE TABLE} definiert.
-
-\vspace{0.4cm}
+Für das Experiment habe ich eine relationale Datenbank shop.db mit SQLite erstellt. Sie besteht aus 4 Tabellen: \texttt{customers}, \texttt{products}, \texttt{orders} und \texttt{order\_items}. Ich habe sie mit SQL-Befehlen wie \texttt{CREATE TABLE} definiert.
 
 \noindent\textbf{Ein Programm, das Daten generiert implementieren}\par
 \medskip 
 
-\noindent Ich habe eine Liste von Daten die von AI generiert wurde benutzt und mit verschiedenen Kombinationen verschiedene customer, products, etc. zu generieren.
-
-\vspace{0.4cm}
+Ich habe eine Liste von Daten die von AI generiert wurde benutzt und mit verschiedenen Kombinationen verschiedene customer, products, etc. zu generieren.
 
 \noindent\textbf{Zeiten von SQL Abfragen messen}\par
 \medskip
@@ -158,22 +156,20 @@
 
 \subsubsection{Prioritäten}
 
-\noindent Zuerst habe ich probiert die Datenbank zum Funktioneren zu bringen, anstatt and Visuelles zu arbeiten.\\
+Zuerst habe ich probiert die Datenbank zum Funktioneren zu bringen, anstatt and Visuelles zu arbeiten.
 
-\noindent Weil ich das Projekt am Anfang geplannt habe war die Arbeit strukturierter und schneller.\\
+Weil ich das Projekt am Anfang geplannt habe war die Arbeit strukturierter und schneller.
 
-\noindent Bericht während dem Programmieren und Warten zu schreiben hat Zeit gespart.
+Bericht während dem Programmieren und Warten zu schreiben hat Zeit gespart.
 
 \subsubsection{Hilfreiche und hinderliche Schritte}
 
 \noindent\textbf{Hilfreich}\par
 \medskip
 
-\noindent Ich habe das Projekt in kleinere Teile aufgeteilt so wurde die Arbeit übersichtlicher.\\
+Ich habe das Projekt in kleinere Teile aufgeteilt so wurde die Arbeit übersichtlicher.
 
-\noindent Ich habe SRP (Single Responsibility Principle) benutzt, damit der Source Code lesbar und wiederverwendbar ist. 
-
-\vspace{0.4cm}
+Ich habe SRP (Single Responsibility Principle) benutzt, damit der Source Code lesbar und wiederverwendbar ist.
 
 \noindent\textbf{Hinderlich}\par
 \medskip
@@ -186,7 +182,15 @@
 
 \noindent Ich habe den Zeitplan eingehalten, da ich das Projekt in kleinere Aufgaben eingeteilt habe. Ich habe Aufgaben nach Priorität bearbeitet.
 
+\subsection{Chris Braun }
+
 % 6. Quellen
 \section{Angabe und Begründung der Quellen}
+
+\begin{itemize}
+  \item \textbf{Overleaf (overleaf.com):} Wurde für LaTeX-Formatierung und Syntax genutzt. Auf dieser Website werden Formatierung auch mit Beispielen erklärt. (10.12.2026)
+  \item \textbf{W3Schools (w3schools.com):} Diese Seite wurde verwendet um Python Syntax und Funktionen zu recherchieren. Alle Funktionen auf der Seite sind strukturiert und mit Beispielen erklärt. (10.12.2026)
+  \item \textbf{GitHub Copilot (Inline Suggestions in VSCode):} Wurde ohne Prompts und ausschließlich zur Autovervollständigung von LaTeX Befehlen und zur Korrektur von Tippfehlern benutzt, um Zeit zu sparen. (10.12.2026)
+\end{itemize}
 
 \end{document}
