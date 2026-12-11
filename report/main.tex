@@ -18,10 +18,16 @@
 \usepackage{marginnote}
 \usepackage{xcolor}
 \usepackage{enumitem}
+\usepackage{titlesec}
 \usepackage{hyperref}
 \setlist{nosep}
 
 \setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\partopsep}{0pt}
+\titlespacing*{\section}{0pt}{0.7ex}{0.4ex}
+\titlespacing*{\subsection}{0pt}{0.6ex}{0.3ex}
+\titlespacing*{\subsubsection}{0pt}{0.5ex}{0.2ex}
 
 \title{Wie beeinflusst die Größe der Datenbank die Ausführungszeit verschiedener SQL Abfragen}
 
@@ -132,17 +138,14 @@ Die Präsentation hat 9 Schritte: (1) Titelblatt, (2) Motivation und Relevanz, (
 \subsubsection{Wurden meine Ziele erreicht?}
 
 \noindent\textbf{Relationale Datenbank erstellt}\par
-\medskip
 
 Für das Experiment habe ich eine relationale Datenbank shop.db mit SQLite erstellt. Sie besteht aus 4 Tabellen: \texttt{customers}, \texttt{products}, \texttt{orders} und \texttt{order\_items}. Ich habe sie mit SQL-Befehlen wie \texttt{CREATE TABLE} definiert.
 
 \noindent\textbf{Ein Programm, das Daten generiert implementieren}\par
-\medskip 
 
 Ich habe eine Liste von Daten die von AI generiert wurde benutzt und mit verschiedenen Kombinationen verschiedene customer, products, etc. zu generieren.
 
 \noindent\textbf{Zeiten von SQL Abfragen messen}\par
-\medskip
 
 \noindent Ich habe mit der library time die Zeit vom Start der Abfrage bis Ende der Abrage in Millisekunden gemessen. Zuerst habe ich 5 warm up runs gemacht, um Probleme wie Cache zu reduzieren. Dadurch sind die Messung besser vergleichbar. 
 
@@ -157,14 +160,12 @@ Bericht während dem Programmieren und Warten zu schreiben hat Zeit gespart.
 \subsubsection{Hilfreiche und hinderliche Schritte}
 
 \noindent\textbf{Hilfreich}\par
-\medskip
 
 Ich habe das Projekt in kleinere Teile aufgeteilt so wurde die Arbeit übersichtlicher.
 
 Ich habe SRP (Single Responsibility Principle) benutzt, damit der Source Code lesbar und wiederverwendbar ist.
 
 \noindent\textbf{Hinderlich}\par
-\medskip
 
 \noindent Ich musste die Zeit der SQL Abfragen mehrere Male messen, was sehr viel Zeit verschwendet hat. Ich hätte zuerst das Programm testen sollen.
 
@@ -178,16 +179,16 @@ Ich habe SRP (Single Responsibility Principle) benutzt, damit der Source Code le
 
 \subsubsection{Wurden meine Ziele erreicht? }
 
-\noindent/textbf{Informationen für die Präsentation rausschreiben und vorbereiten }\par\medskip
+\noindent\textbf{Informationen für die Präsentation rausschreiben und vorbereiten}\par
 
 Für die Präsentation der datenbank analysierte ich die verschiedenen Prozesse und Ergebnisse und ordnete sie in eine logische Reihenfolge. 
 
 
-\noindent/textbf{Struktur der Präsentation logisch für die Leitfrage erstellen }\par\medskip
+\noindent\textbf{Struktur der Präsentation logisch für die Leitfrage erstellen}\par
 
 Ich habe unsere Präsentation logisch und möglichst verständlich  in mehrere Teile eingeteilt die verständlich helfen Leuten den Prozess näherzubringen und auf die Beantwortung Leitfrage vorzubereiten un sie daraufhin zu beantworten. 
 
-\noindent/textbf{Präsentation auf Basis der Struktur und den rausgeschriebenen Informationen erstellen}\par\medskip
+\noindent\textbf{Präsentation auf Basis der Struktur und den rausgeschriebenen Informationen erstellen}\par
 
 Ich habe unsere präsentation erstellt die nach der Struktur verläuft und die Infos enthält die wir aus dem experiment erhalten haben.
 
@@ -198,12 +199,10 @@ Zuerst musste ich die Basis für die Präsentation vorbereiten um die Präsentat
 \subsubsection {Hilfreiche und Hinderliche Schritte }
 
 \noindent\textbf{Hilfreich}\par
-\medskip
 
 Das erstellen einer Präsentation und eines Berichtes haben eine klare Reihenfolge wodurch die Erstellung nicht schwer war.Ich war außerdem sehr motiviert ,da das Thema mich interessiert und ich während des erstellens konstant am lernen war.Außerdem hatte ich konatante unterstützung von meinem Partner Baccus der sich gut damit auskennt. 
 
 \noindent\textbf{Hinderlich}\par
-\medskip
 
 Ich hatte mehrere technische Probleme die sehr hinderlich waren da ich dadurch mehrere male alles neu schreiben musste. 
 
