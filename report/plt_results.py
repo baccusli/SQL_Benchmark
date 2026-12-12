@@ -22,5 +22,10 @@ def create_plot(query, times):
 
     plt.tight_layout()
 
+    filename = query.lower().replace(" ", "_")
     plt.savefig(f"{query}.png", dpi = 300)
     plt.show()
+
+create_plot("WHERE", where_times)
+create_plot("GROUP BY", group_by_times)
+create_plot("JOIN", join_times)
