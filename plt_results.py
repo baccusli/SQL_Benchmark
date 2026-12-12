@@ -24,8 +24,31 @@ def create_plot(query, times):
 
     filename = query.lower().replace(" ", "_")
     plt.savefig(f"{query}.png", dpi = 300)
-    plt.show()
+
+    plt.close()
 
 create_plot("WHERE", where_times)
 create_plot("GROUP BY", group_by_times)
 create_plot("JOIN", join_times)
+
+database_sizes = [
+    "Small",
+    "Medium",
+    "Large",
+    "Very large"
+]
+
+plt.plot(database_sizes, where_times, label = "WHERE", linewidth = 2.0)
+plt.plot(database_sizes, group_by_times, label = "GROUP BY", linewidth = 2.0)
+plt.plot(database_sizes, join_times, label = "JOIN", linewidth = 2.0)
+
+plt.title("Comparison of all query execution times")
+plt.xlabel("Database size")
+plt.ylabel("Execution times (ms)")
+
+plt.legend()
+plt.grid(True, linestyle = "--", alpha = 0.5)
+plt.tight_layout()
+
+plt.savefig("comparison.png", dpi = 300)
+plt.close()
